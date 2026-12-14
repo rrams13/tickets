@@ -1,0 +1,17 @@
+# Dependencias de RemisionApp
+# Instalar con: pip install -r requirements.txt
+
+# ── Requeridas ─────────────────────────────────────────────────────────────────
+# (ninguna — solo stdlib de Python 3.11+)
+
+# ── Recomendadas (mejoran la experiencia) ─────────────────────────────────────
+
+# Procesamiento avanzado de imágenes (JPG, BMP, GIF, etc.)
+# y pegado desde portapapeles en Windows:
+Pillow>=10.0.0
+
+# Impresión directa en Windows sin pop-ups:
+pywin32>=306
+
+# ── Para compilar el .exe instalable ──────────────────────────────────────────
+pyinstaller>=6.0.0
